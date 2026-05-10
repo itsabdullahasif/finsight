@@ -64,8 +64,7 @@ def _build_pipeline() -> Pipeline:
                 LogisticRegression(
                     max_iter=2000,
                     class_weight="balanced",
-                    solver="liblinear",
-                    multi_class="auto",
+                    solver="lbfgs",
                 ),
             ),
         ]

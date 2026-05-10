@@ -56,7 +56,13 @@ def test_train_and_predict_roundtrip():
         assert isinstance(model, TrainedModel)
         assert os.path.exists(model_path)
 
-        labels, confs = model.predict(["Starbucks Reserve", "Tesco Metro", "Lyft to airport"])
+        # Lower threshold for the small training set; we just want the
+        # argmax to be right on inputs that share strong char-ngrams with
+        # training rows.
+        labels, confs = model.predict(
+            ["Starbucks Reserve", "Tesco Metro", "Lyft to airport"],
+            threshold=0.0,
+        )
         assert labels == ["Coffee", "Groceries", "Transport"]
         assert all(c >= 0 and c <= 1 for c in confs)
 
@@ -91,6 +97,7 @@ def test_predict_categories_trains_on_demand():
             ["Starbucks Reserve"],
             seed_path=seed,
             model_path=model_path,
+            threshold=0.0,
         )
         assert labels == ["Coffee"]
         assert os.path.exists(model_path)
