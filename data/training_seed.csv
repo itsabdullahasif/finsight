@@ -1,0 +1,167 @@
+description,category
+Tesco Express Camden,Groceries
+Tesco Metro Bond Street,Groceries
+Sainsburys Local Angel,Groceries
+Sainsburys Superstore,Groceries
+Aldi Hackney,Groceries
+Aldi Wembley,Groceries
+Lidl East Finchley,Groceries
+Lidl North,Groceries
+Waitrose Marylebone,Groceries
+Whole Foods Kensington,Groceries
+Trader Joes Manhattan,Groceries
+Kroger Atlanta,Groceries
+Walmart Grocery Pickup,Groceries
+Co-op Food Islington,Groceries
+Morrisons Camden,Groceries
+Starbucks #4421,Coffee
+Starbucks Reserve,Coffee
+Starbucks Soho,Coffee
+Costa Coffee Kings Cross,Coffee
+Costa Coffee Camden,Coffee
+Pret A Manger Liverpool St,Coffee
+Pret A Manger Holborn,Coffee
+Cafe Nero Manchester,Coffee
+Cafe Nero Oxford Circus,Coffee
+Dunkin Donuts NYC,Coffee
+Peet's Coffee SF,Coffee
+Krispy Kreme Donuts,Coffee
+Local Cafe Brunch,Coffee
+The Coffee Shop,Coffee
+McDonalds Drive Thru,Restaurants
+Burger King Picadilly,Restaurants
+KFC Leeds,Restaurants
+Subway Sandwich,Restaurants
+Chipotle Mexican Grill,Restaurants
+Nando's Soho,Restaurants
+Wagamama Westfield,Restaurants
+Pizza Hut Order,Restaurants
+Pizza Express,Restaurants
+Domino's Pizza,Restaurants
+Sushi Samba,Restaurants
+The Italian Restaurant,Restaurants
+Deliveroo Order,Restaurants
+Uber Eats Order,Restaurants
+DoorDash Delivery,Restaurants
+Grubhub Order,Restaurants
+Just Eat Takeaway,Restaurants
+Uber Trip 9XJ-12,Transport
+Uber Ride Friday Night,Transport
+Lyft Ride to Office,Transport
+Bolt Ride,Transport
+TfL Travel Charge,Transport
+Oyster Top Up,Transport
+Trainline Booking,Transport
+SNCF Paris Train,Transport
+Amtrak Acela,Transport
+NYC Subway Metro Card,Transport
+Yellow Cab Manhattan,Transport
+Parking Meter,Transport
+Congestion Charge,Transport
+Shell Petrol Station,Fuel
+BP Fuel Stop,Fuel
+Esso Garage,Fuel
+Texaco Gas,Fuel
+Mobil Gas Station,Fuel
+Chevron Fuel,Fuel
+Costco Gas,Fuel
+Comcast Internet,Utilities
+Xfinity Internet,Utilities
+Verizon Wireless,Utilities
+EE Mobile,Utilities
+Vodafone Bill,Utilities
+British Gas Bill,Utilities
+EDF Energy Electric,Utilities
+Thames Water Bill,Utilities
+Geico Auto Insurance,Utilities
+Aviva Insurance Premium,Utilities
+Rent Payment Landlord,Rent
+Property Management Co,Rent
+Mortgage Payment Wells Fargo,Rent
+Council Tax Borough,Rent
+Monthly Salary Employer,Salary
+Payroll Direct Deposit,Salary
+Wages Bi-Weekly,Salary
+Tax Refund HMRC,Salary
+IRS Tax Refund,Salary
+Stipend Research,Salary
+Netflix Subscription,Entertainment
+Spotify Premium,Entertainment
+Hulu Plus,Entertainment
+Disney Plus Subscription,Entertainment
+HBO Max,Entertainment
+Apple TV Plus,Entertainment
+Steam Game Purchase,Entertainment
+Xbox Live Membership,Entertainment
+PlayStation Network,Entertainment
+Cinema Ticket Odeon,Entertainment
+Theatre West End,Entertainment
+Concert Ticketmaster,Entertainment
+Amazon Order Prime,Shopping
+Amazon Marketplace,Shopping
+eBay Online Purchase,Shopping
+Etsy Handmade Order,Shopping
+Target Department Store,Shopping
+Best Buy Electronics,Shopping
+H&M Clothing,Shopping
+Zara Online Order,Shopping
+Uniqlo Store,Shopping
+Nike Store,Shopping
+Adidas Online,Shopping
+IKEA Wembley,Shopping
+Wayfair Furniture,Shopping
+Argos Catalogue,Shopping
+John Lewis Department,Shopping
+CVS Pharmacy,Health
+Walgreens Pharmacy,Health
+Boots Pharmacy,Health
+Local Pharmacy Refill,Health
+Hospital Co-pay,Health
+Dentist Visit,Health
+Doctor's Office Visit,Health
+Optician Glasses,Health
+Gym Monthly Membership,Health
+Planet Fitness,Health
+Peloton Subscription,Health
+Veterinary Clinic,Health
+Salon Haircut,Health
+iCloud Storage,Subscriptions
+Google One Storage,Subscriptions
+Dropbox Plus,Subscriptions
+Notion Subscription,Subscriptions
+GitHub Pro,Subscriptions
+Adobe Creative Cloud,Subscriptions
+Microsoft 365 Family,Subscriptions
+Office 365 Business,Subscriptions
+ChatGPT Plus Subscription,Subscriptions
+Patreon Pledge,Subscriptions
+Substack Newsletter,Subscriptions
+NYT Digital Subscription,Subscriptions
+Airbnb Stay London,Travel
+Booking.com Hotel,Travel
+Expedia Flight,Travel
+Hotels.com Reservation,Travel
+Hilton Hotel Stay,Travel
+Marriott Hotel,Travel
+Ryanair Flight,Travel
+EasyJet Booking,Travel
+Delta Airlines,Travel
+United Airlines,Travel
+British Airways Flight,Travel
+University Tuition Fee,Education
+College Tuition,Education
+Coursera Course,Education
+Udemy Course Purchase,Education
+edX Verified Certificate,Education
+Textbook Amazon Education,Education
+Stationery Office,Education
+Library Late Fee,Education
+Barnes and Noble Books,Education
+Waterstones Books,Education
+ATM Withdrawal Local,Other
+Cash Out Bank,Other
+Bank Transfer Internal,Other
+Donation Red Cross,Other
+Charity Oxfam,Other
+Refund Online Store,Other
+Cashback Credit Card,Other
